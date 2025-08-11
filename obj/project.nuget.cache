@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "m3z2yKc8rQo=",
+  "success": true,
+  "projectFilePath": "/Users/managedserviceit-frontend/Library/CloudStorage/OneDrive-MandiriInhealth/Code/demo_project/demo_project.csproj",
+  "expectedPackageFiles": [
+    "/Users/managedserviceit-frontend/.nuget/packages/fastexpressioncompiler/5.0.2/fastexpressioncompiler.5.0.2.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/rulesengine/6.0.0/rulesengine.6.0.0.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/system.io.pipelines/9.0.1/system.io.pipelines.9.0.1.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/system.linq.dynamic.core/1.6.0.1/system.linq.dynamic.core.1.6.0.1.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/system.text.encodings.web/9.0.1/system.text.encodings.web.9.0.1.nupkg.sha512",
+    "/Users/managedserviceit-frontend/.nuget/packages/system.text.json/9.0.1/system.text.json.9.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
